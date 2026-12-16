@@ -1,6 +1,6 @@
 # Serial-Adder-Using-Verilog
-## Reg No: 212226370004
-## Name: SANTHOSH P
+## Reg No: 212226370006
+## Name: SUBASHRI M
 ## EXPT. NO. :4 DESIGN OF SERIAL ADDER USING VERILOG
 ## Aim:
 To design and simulate a Serial Adder using Verilog HDL, implement the
